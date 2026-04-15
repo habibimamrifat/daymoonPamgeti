@@ -1,0 +1,13 @@
+services:
+  server:
+    build:
+      context: .
+    container_name: node_app
+    image: arafat2025/daymoon:latest
+    platform: linux/amd64
+    environment:
+      NODE_ENV: production
+    env_file:
+      - .env
+    ports:
+      - 5032:5032
